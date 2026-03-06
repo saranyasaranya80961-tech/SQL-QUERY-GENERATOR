@@ -1,0 +1,18 @@
+SQL QUERY GENERATOR
+
+SQL QUERY GENERATOR using IBM Granite 3.3 2B Instruct Model.
+
+
+Click below to view and run the project:
+
+👉 [Open in Google Colab](https://colab.research.google.com/drive/1ZVtj2DGXKcSGjvYmv_ULYBQAiR9J8OWH?usp=sharing)
+
+
+
+## 🛠 Technologies Used
+
+- Python
+- IBM Granite 3.3 2B Instruct
+- Gradio
+- Google Colab
+
